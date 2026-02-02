@@ -1,0 +1,26 @@
+body {
+    background-color: #0f172a;
+    color: #e5e7eb;
+}
+
+h1, h2, h3 {
+    color: #38bdf8;
+}
+
+.card {
+    background: linear-gradient(145deg, #1e293b, #020617);
+    padding: 25px;
+    border-radius: 18px;
+    margin-bottom: 25px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+.badge {
+    display: inline-block;
+    background-color: #38bdf8;
+    color: #020617;
+    padding: 6px 14px;
+    border-radius: 999px;
+    margin: 6px 6px 6px 0;
+    font-weight: 600;
+}
